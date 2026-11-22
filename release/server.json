@@ -3,12 +3,26 @@
   "name": "io.github.quantumsequrity/qnsqy",
   "title": "QNSQY",
   "description": "Linux only, local: post-quantum CBOM scan, encrypt to public keys, verify. Takes no secrets",
-  "version": "7.2.53",
+  "version": "7.2.54",
+  "websiteUrl": "https://quantumsequrity.com/agents",
+  "repository": {
+    "url": "https://github.com/quantumsequrity/qnsqy",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://quantumsequrity.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
   "packages": [
     {
       "registryType": "npm",
       "identifier": "qnsqy",
-      "version": "7.2.53",
+      "version": "7.2.54",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
