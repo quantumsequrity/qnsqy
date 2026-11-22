@@ -1,11 +1,9 @@
-# QNSQY v7.2.54 SHA-256 Checksums (consumed by install.sh / install.ps1)
-# This header is part of the ML-DSA-87-signed payload (checksums.txt.sig).
-# Format: <sha256 hex (lowercase)><two spaces><filename>
+b6d316891cdef4cf084801a2e314728d598822d8f970dfb42bdaeb273fbc84e3  qnsqy-7.2.54-1.20261122080648.gecdc7782.x86_64.rpm
+b035a5c9c1cede130d2f1c8f1f9c7e37d2d2231ff705b88a11f196a75c8e275b  qnsqy-7.2.54-1.20261122082135.gecdc7782.aarch64.rpm
 d21eaacc8fdcd9a9baba70d601f5ef804aeb7c72208358a2f9e37d236438574e  qnsqy_7.2.54-1_amd64.deb
-b6d316891cdef4cf084801a2e314728d598822d8f970dfb42bdaeb273fbc84e3  qnsqy-7.2.54-1.x86_64.rpm
 1c008aa2583f11f2b72a2bda3649274a134807d5f57afaa23b64d84519f3780e  qnsqy_7.2.54-1_arm64.deb
-b035a5c9c1cede130d2f1c8f1f9c7e37d2d2231ff705b88a11f196a75c8e275b  qnsqy-7.2.54-1.aarch64.rpm
-0c1d6ed5c9b57dd329fe884c8168530cc534d71c817ba2424590ed3bb586438e  qnsqy-7.2.54-linux-x86_64-static.tar.gz
+358f0fcbda9b67ed46f0bd21722d5864158525849d52cf04574adb515b77dcee  qnsqy-7.2.54.cdx.json
 2c3206282f265e1520ae2fa85bd94c5b5133a62ff23e737059c7143777a877d6  qnsqy-7.2.54-linux-aarch64-static.tar.gz
+0c1d6ed5c9b57dd329fe884c8168530cc534d71c817ba2424590ed3bb586438e  qnsqy-7.2.54-linux-x86_64-static.tar.gz
 68c2c8532d77a5ff6d6055117f9c5ed05666353c6d036b29fbc06da384033d57  qnsqy-7.2.54-x86_64.exe
 b5a50b213f383861c6aeba5d90e940a30fc8d1b34dfd460598825d96978b63e3  qnsqy-setup-7.2.54.exe
